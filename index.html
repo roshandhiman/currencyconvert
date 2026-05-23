@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CURRENCY CONVERTER</title>
+        <link rel="stylesheet" href="style.css">
+        
+    </head>
+    
+    <body>
+        <div class="container">
+        <h1> SIMPLE CURRENCY CONVERTER</h1>
+        <input type="number"
+                id="amount"
+                placeholder="Enter Amount">
+        <select id="from">
+            <option value="INR" selected>INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="CHF">CHF - Swiss Franc</option>
+            <option value="CNY">CNY - Chinese Yuan</option>
+            <option value="SGD">SGD - Singapore Dollar</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="PKR">PKR - Pakistani Rupee</option>
+            <option value="BDT">BDT - Bangladeshi Taka</option>
+            <option value="LKR">LKR - Sri Lankan Rupee</option>
+            <option value="NPR">NPR - Nepalese Rupee</option>
+            <option value="SAR">SAR - Saudi Riyal</option>
+            <option value="QAR">QAR - Qatari Riyal</option>
+            <option value="KWD">KWD - Kuwaiti Dinar</option>
+            <option value="OMR">OMR - Omani Rial</option>
+            <option value="BHD">BHD - Bahraini Dinar</option>
+            <option value="TRY">TRY - Turkish Lira</option>
+            <option value="RUB">RUB - Russian Ruble</option>
+            <option value="KRW">KRW - South Korean Won</option>
+            <option value="THB">THB - Thai Baht</option>
+            <option value="MYR">MYR - Malaysian Ringgit</option>
+            <option value="IDR">IDR - Indonesian Rupiah</option>
+            <option value="PHP">PHP - Philippine Peso</option>
+            <option value="VND">VND - Vietnamese Dong</option>
+            <option value="HKD">HKD - Hong Kong Dollar</option>
+            <option value="NZD">NZD - New Zealand Dollar</option>
+            <option value="SEK">SEK - Swedish Krona</option>
+            <option value="NOK">NOK - Norwegian Krone</option>
+            <option value="DKK">DKK - Danish Krone</option>
+            <option value="PLN">PLN - Polish Zloty</option>
+            <option value="HUF">HUF - Hungarian Forint</option>
+            <option value="CZK">CZK - Czech Koruna</option>
+            <option value="RON">RON - Romanian Leu</option>
+            <option value="UAH">UAH - Ukrainian Hryvnia</option>
+            <option value="ILS">ILS - Israeli Shekel</option>
+            <option value="EGP">EGP - Egyptian Pound</option>
+            <option value="NGN">NGN - Nigerian Naira</option>
+            <option value="ZAR">ZAR - South African Rand</option>
+            <option value="MAD">MAD - Moroccan Dirham</option>
+            <option value="MXN">MXN - Mexican Peso</option>
+            <option value="BRL">BRL - Brazilian Real</option>
+            <option value="ARS">ARS - Argentine Peso</option>
+            <option value="CLP">CLP - Chilean Peso</option>
+            <option value="COP">COP - Colombian Peso</option>
+            <option value="PEN">PEN - Peruvian Sol</option>
+            <option value="ISK">ISK - Icelandic Krona</option>
+        </select>
+        <select id="to">
+            <option value="INR" selected>INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="CHF">CHF - Swiss Franc</option>
+            <option value="CNY">CNY - Chinese Yuan</option>
+            <option value="SGD">SGD - Singapore Dollar</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="PKR">PKR - Pakistani Rupee</option>
+            <option value="BDT">BDT - Bangladeshi Taka</option>
+            <option value="LKR">LKR - Sri Lankan Rupee</option>
+            <option value="NPR">NPR - Nepalese Rupee</option>
+            <option value="SAR">SAR - Saudi Riyal</option>
+            <option value="QAR">QAR - Qatari Riyal</option>
+            <option value="KWD">KWD - Kuwaiti Dinar</option>
+            <option value="OMR">OMR - Omani Rial</option>
+            <option value="BHD">BHD - Bahraini Dinar</option>
+            <option value="TRY">TRY - Turkish Lira</option>
+            <option value="RUB">RUB - Russian Ruble</option>
+            <option value="KRW">KRW - South Korean Won</option>
+            <option value="THB">THB - Thai Baht</option>
+            <option value="MYR">MYR - Malaysian Ringgit</option>
+            <option value="IDR">IDR - Indonesian Rupiah</option>
+            <option value="PHP">PHP - Philippine Peso</option>
+            <option value="VND">VND - Vietnamese Dong</option>
+            <option value="HKD">HKD - Hong Kong Dollar</option>
+            <option value="NZD">NZD - New Zealand Dollar</option>
+            <option value="SEK">SEK - Swedish Krona</option>
+            <option value="NOK">NOK - Norwegian Krone</option>
+            <option value="DKK">DKK - Danish Krone</option>
+            <option value="PLN">PLN - Polish Zloty</option>
+            <option value="HUF">HUF - Hungarian Forint</option>
+            <option value="CZK">CZK - Czech Koruna</option>
+            <option value="RON">RON - Romanian Leu</option>
+            <option value="UAH">UAH - Ukrainian Hryvnia</option>
+            <option value="ILS">ILS - Israeli Shekel</option>
+            <option value="EGP">EGP - Egyptian Pound</option>
+            <option value="NGN">NGN - Nigerian Naira</option>
+            <option value="ZAR">ZAR - South African Rand</option>
+            <option value="MAD">MAD - Moroccan Dirham</option>
+            <option value="MXN">MXN - Mexican Peso</option>
+            <option value="BRL">BRL - Brazilian Real</option>
+            <option value="ARS">ARS - Argentine Peso</option>
+            <option value="CLP">CLP - Chilean Peso</option>
+            <option value="COP">COP - Colombian Peso</option>
+            <option value="PEN">PEN - Peruvian Sol</option>
+            <option value="ISK">ISK - Icelandic Krona</option>
+        </select>
+        <button id="convert">
+            CONVERT
+        </button>
+        <p id="result"></p>
+        <script src="script.js"></script>
+        </div>
+    </body>
+</html>
